@@ -39,6 +39,7 @@
 using namespace std;
 // Defines
 #define rep(i, n) for (int i = 0; i < (int)n; i++)
+#define irep(i, n) for (int i = n - 1; i != -1; i--)
 #define REP(i, n) for (int i = 1; i <= (int)n; i++)
 #define all(a) a.begin(), a.end()
 #define FLASH cout << endl
@@ -136,6 +137,17 @@ pair<T, T> operator-(const pair<T, T>& a) {
 template <class T>
 ostream& operator<<(ostream& out, const pair<T, T>& a) {
   return out << a.first << " " << a.second;
+}
+template <class T>
+vector<T> operator+(vector<T>& A, vector<T>& B) {
+  vector<T> C(A.size() + B.size());
+  rep(i, A.size()) {
+    C[i] = A[i];
+  }
+  rep(i, B.size()) {
+    C[A.size() + i] = B[i];
+  }
+  return C;
 }
 
 
@@ -686,3 +698,20 @@ __int128_t ceildiv(__int128_t a, __int128_t b) {
 #define dein(a, b) a b; cin >> b;
 
 // ---------------------- END MY LIBRARY ----------------------
+
+// codespace
+void dfs(vector<bool>& vis, int v, int mode, Graph& G) {
+  vis[v] = true;
+  for (int nv : G[v]) {
+    if (vis[nv]) continue;
+    if (mode ^ (int)(v < nv)) {
+      dfs(vis, nv, mode ^ 1, G);
+    }
+  }
+}
+
+int main() {
+  
+}
+
+// A[1] + B[2] + A[3]

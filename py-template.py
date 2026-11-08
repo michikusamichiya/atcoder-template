@@ -71,3 +71,8 @@ def base_n(x, n):
   return ''.join(reversed(res))
 
 # ---------------------- END MY LIBRARY ----------------------
+
+def main():
+  pass
+
+main()

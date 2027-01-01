@@ -1,0 +1,1 @@
+acc submit /home/michikusamichiya/competitive/main.cpp

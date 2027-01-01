@@ -1,0 +1,1 @@
+~/competitive/sh/test.sh

@@ -1,0 +1,1 @@
+oj t -c "/home/michikusamichiya/competitive/a.out < /home/michikusamichiya/competitive/in.txt" -d ./tests/ -S -N
